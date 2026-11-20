@@ -29,22 +29,9 @@
   <link rel="icon" type="image/jpeg" sizes="32x32" href="/img/prof6-fav-32.jpg">
   <link rel="icon" type="image/jpeg" sizes="16x16" href="/img/prof6-fav-16.jpg">
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <!-- Font Awesome (CSS-only, avoids bundling the React FA packages) -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-87VLD5FYRB"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-87VLD5FYRB');
-  </script>
+  <!-- Fonts (Montserrat, Inter, Font Awesome) are self-hosted via npm packages
+       imported in src/main.jsx, so no visitor data goes to Google or a CDN.
+       Google Analytics loads only after cookie consent: see src/consent.js. -->
 </head>
 <body>
   <div id="root"></div>

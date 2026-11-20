@@ -1,3 +1,5 @@
+import { openCookieSettings } from '../consent.js';
+
 const SOCIALS = [
   { href: 'https://www.linkedin.com/in/jan-rajnoha-59116a64', icon: 'fab fa-linkedin-in', label: 'LinkedIn'   },
   { href: 'https://github.com/JanRajnoha/',                    icon: 'fab fa-github',       label: 'GitHub'    },
@@ -42,6 +44,10 @@ export default function Footer() {
       <div className="copyright-bar py-3">
         <small>
           &copy; {new Date().getFullYear()} Jan Rajnoha. All rights reserved.
+          <span className="mx-2" aria-hidden="true">·</span>
+          <button type="button" className="cookie-settings-link" onClick={openCookieSettings}>
+            Cookie settings
+          </button>
         </small>
       </div>
     </footer>
