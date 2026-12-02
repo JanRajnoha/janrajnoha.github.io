@@ -57,6 +57,62 @@ export const projects = [
     ],
   },
   {
+    id: 12,
+    title: 'ADO PR Enhancer',
+    image: '/img/portfolio/AdoPrEnhancer.jpg',
+    tags: ['Browser Extension', 'Azure DevOps', 'JavaScript'],
+    description: [
+      '<strong>ADO PR Enhancer</strong> is a browser extension that makes pull request reviews and sprint planning in <strong>Azure DevOps</strong> easier. It gives developers a clearer view of code changes and review progress, gathers their pull requests into one dashboard and helps teams carry unfinished work into the next sprint.',
+      'Built with <strong>JavaScript, HTML and CSS</strong> for <strong>Microsoft Edge</strong> and <strong>Chrome</strong>. It adds change statistics, personal review tracking, notifications and configurable settings directly to Azure DevOps, supports multiple languages and keeps its settings and review data in local browser storage.',
+      'It talks to the <strong>Azure DevOps REST APIs</strong> using the existing browser session, so there is no backend to run and no personal access token to set up. Sprint changes are only made when the user explicitly runs them.',
+    ],
+    links: [
+      { label: 'Edge Add-ons', href: 'https://microsoftedge.microsoft.com/addons/detail/ado-pr-enhancer/ojhmfhhkbddfdiajnjcpecbpbinaghip', iconClass: 'fab fa-edge', variant: 'primary' },
+    ],
+  },
+  {
+    id: 9,
+    // Work in progress: hidden until the app is ready (remove `hidden` to publish)
+    hidden: true,
+    title: 'Whinote',
+    image: '/img/portfolio/Whinote.jpg',
+    tags: ['Notes & Whiteboard', 'WinUI 3', 'Android'],
+    description: [
+      '<strong>Whinote</strong> is an offline-first digital notebook and whiteboard for people who switch between handwriting, typing and sketching. Meeting notes, diagrams and reference images live together on one canvas, and the editor works fully offline.',
+      'Built in <strong>C# and .NET</strong> with a <strong>WinUI 3</strong> app for Windows and a native <strong>Android</strong> client. Both share one document and editing engine for pressure-sensitive ink, rich text, editable diagrams and PDF export. The project also includes a <strong>React</strong> website and an <strong>ASP.NET Core API</strong>.',
+      'Notebooks can be synced and backed up to <strong>Google Drive, OneDrive, S3-compatible storage or Azure Blob Storage</strong>. A Premium plan adds cross-device sync and real-time collaboration through a managed cloud service using <strong>Microsoft Entra External ID</strong>, <strong>Azure SQL</strong> and private Azure Blob Storage.',
+    ],
+    links: [],
+  },
+  {
+    id: 10,
+    // Work in progress: hidden until the app is ready (remove `hidden` to publish)
+    hidden: true,
+    title: 'Glimlane',
+    image: '/img/portfolio/Glimlane.jpg',
+    tags: ['Dashboard', 'WinUI 3', '.NET'],
+    description: [
+      '<strong>Glimlane</strong> is a personal information dashboard that brings what you need during the day into one place. A customizable dashboard and independent desktop widgets keep weather, schedule, tasks, notes and more in view without interrupting work.',
+      'Built with <strong>C#, .NET and the Windows App SDK</strong> as a native <strong>WinUI 3</strong> app, with a modular architecture for adding new tiles and services. The dashboard and widgets share a local workspace, and the app is packaged for the <strong>Microsoft Store</strong>.',
+      'It connects to <strong>Open-Meteo</strong> for weather, <strong>Microsoft Graph</strong> for Outlook calendar and mail, <strong>Spotify</strong> for media, and <strong>Tiingo</strong> or <strong>Financial Modeling Prep</strong> for stock data. A commute view uses <strong>Azure Maps</strong> through a separate <strong>ASP.NET Core API</strong>.',
+    ],
+    links: [],
+  },
+  {
+    id: 11,
+    // Work in progress: hidden until the app is ready (remove `hidden` to publish)
+    hidden: true,
+    title: 'Control',
+    image: '/img/portfolio/Control.jpg',
+    tags: ['Admin Tool', 'WinUI 3', 'ASP.NET Core'],
+    description: [
+      '<strong>Control</strong> is a central management app for a growing family of software products, currently Whinote and Glimlane. Customers, subscriptions, prices, promotional access and service status are managed in one place, while each product stays responsible for its own data.',
+      'Built with <strong>C# and .NET</strong>: a <strong>WinUI 3</strong> desktop app on the Windows App SDK, a standalone <strong>ASP.NET Core REST API</strong> and a <strong>SQL Server</strong> database via <strong>Entity Framework Core</strong>. Its modular architecture gives each product its own permissions and secure API access.',
+      "Administrators sign in with <strong>Microsoft Entra</strong>, and <strong>Azure DevOps</strong> integration shows each product's repositories, work items and pipelines. Shared customer identity, billing and payments across products are next on the roadmap.",
+    ],
+    links: [],
+  },
+  {
     id: 5,
     title: 'ISUF',
     image: '/img/portfolio/ISUF.png',
