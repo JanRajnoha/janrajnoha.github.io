@@ -12,7 +12,7 @@ export default function Portfolio() {
         <div className="section-divider mx-auto mb-5" />
 
         <div className="row g-4">
-          {projects.map((p) => (
+          {projects.filter((p) => !p.hidden).map((p) => (
             <div key={p.id} className="col-sm-6 col-lg-4">
               <PortfolioCard project={p} onClick={() => setActive(p)} />
             </div>
