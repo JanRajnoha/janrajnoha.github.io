@@ -29,6 +29,35 @@ export const projects = [
   },
   {
     id: 3,
+    title: 'Čarokavárna',
+    image: '/img/portfolio/Carokavarna.png',
+    tags: ['Website', 'HTML/CSS/JS'],
+    description: [
+      '<strong>Čarokavárna</strong> is a magical café in Brno, and its atmosphere is what brings guests in. The café needed a web presence that carries that atmosphere online, so visitors get a taste of the magic before they ever walk through the door.',
+      'Built with pure <strong>HTML, CSS and JavaScript</strong>. Photo galleries move on by themselves or with a tap, each photo burning away to reveal the next. Many parts of the page respond to a click with a small animation, and content rises out of drifting mist as you scroll, so browsing the site feels a little like magic. Available in <strong>Czech and English</strong>.',
+    ],
+    links: [
+      { label: 'Website', href: 'https://carokavarna.com/', iconClass: 'fas fa-external-link-alt', variant: 'primary' },
+    ],
+  },
+  {
+    // Work in progress: kept here but not shown until the new site goes live (remove `hidden` to publish)
+    id: 4,
+    hidden: true,
+    title: 'Chata Zlatěnka',
+    image: '/img/portfolio/Zlatenka.png',
+    tags: ['Website', 'HTML/CSS/JS'],
+    description: [
+      '<strong>Chata Zlatěnka</strong> is a holiday cottage near Dolní Morava in the Jeseníky Mountains. Its owners needed a modern website that shows the cottage and its surroundings at their best and makes it easy for guests to book a stay directly.',
+      'Built with pure <strong>HTML, CSS and JavaScript</strong>. Guests can look around the cottage in a photo gallery, check availability and send a booking request straight from the page; the form is delivered to the owners via <strong>Web3Forms</strong>, with no backend to run. Available in <strong>Czech, Polish, English and Slovak</strong>.',
+      'Availability is connected to <strong>e-chalupy.cz</strong>, but shown in custom-styled components that match the design of the site. The website stays fully compatible with the portal, and the owners manage all reservations in one place.',
+    ],
+    links: [
+      { label: 'Website', href: 'https://janrajnoha.cz/zlatenka-v1/', iconClass: 'fas fa-external-link-alt', variant: 'primary' },
+    ],
+  },
+  {
+    id: 5,
     title: 'ISUF',
     image: '/img/portfolio/ISUF.png',
     tags: ['Framework', 'UWP', 'Bachelor Thesis'],
@@ -42,7 +71,7 @@ export const projects = [
     ],
   },
   {
-    id: 4,
+    id: 6,
     title: 'The Daily Notes',
     image: '/img/portfolio/TDN_Logo.png',
     tags: ['Organizer App', 'UWP', 'Windows'],
@@ -56,7 +85,7 @@ export const projects = [
     ],
   },
   {
-    id: 5,
+    id: 7,
     title: 'Chatter',
     image: '/img/portfolio/Chatter.png',
     thumbnail: '/img/portfolio/Chatter_Logo.png',
@@ -70,7 +99,7 @@ export const projects = [
     ],
   },
   {
-    id: 6,
+    id: 8,
     title: 'IVS Calculator',
     image: '/img/portfolio/IVSCalc.png',
     tags: ['Calculator', 'UWP', 'CI/CD'],
