@@ -41,9 +41,7 @@ export const projects = [
     ],
   },
   {
-    // Work in progress: kept here but not shown until the new site goes live (remove `hidden` to publish)
     id: 4,
-    hidden: true,
     title: 'Chata Zlatěnka',
     image: '/img/portfolio/Zlatenka.png',
     tags: ['Website', 'HTML/CSS/JS'],
