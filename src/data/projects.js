@@ -51,7 +51,7 @@ export const projects = [
       'Availability is connected to <strong>e-chalupy.cz</strong>, but shown in custom-styled components that match the design of the site. The website stays fully compatible with the portal, and the owners manage all reservations in one place.',
     ],
     links: [
-      { label: 'Website', href: 'https://janrajnoha.cz/zlatenka-v1/', iconClass: 'fas fa-external-link-alt', variant: 'primary' },
+      { label: 'Website', href: 'https://chatazlatenka.cz/', iconClass: 'fas fa-external-link-alt', variant: 'primary' },
     ],
   },
   {
